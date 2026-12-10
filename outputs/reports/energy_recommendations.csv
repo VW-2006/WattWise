@@ -1,0 +1,5 @@
+Category,Finding,Recommendation
+Peak Hour Usage,Highest average usage occurs at hour 18,Review appliance usage around 18:00 and identify appliances that can be used more efficiently.
+Time Period Analysis,Evening has the highest average consumption (155.46 Wh),Monitor appliance usage during Evening and avoid unnecessary simultaneous appliance operation.
+Unusual Consumption,395 unusual observations (2.00% of records),Review unusual consumption readings and compare them with surrounding observations before taking action.
+Consumption Patterns,Cluster 1 has the highest average consumption (172.30 Wh),Review the observations in this high-consumption cluster to understand their common usage conditions.
